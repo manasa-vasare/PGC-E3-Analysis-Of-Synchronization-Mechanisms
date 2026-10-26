@@ -1,0 +1,19 @@
+# Binaries and build artifacts
+bin/
+*.exe
+*.o
+*.out
+
+# Program executables
+race
+critical
+atomic
+barrier
+semaphore
+compare_sync
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
